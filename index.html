@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waypoint — Privacy Policy</title>
+<meta name="description" content="Waypoint's privacy policy: everything stays on your device, one exception for barcode lookups.">
+<style>
+  :root {
+    --bg: #F4EEE6;
+    --surface: #FFFCF7;
+    --ink: #26211B;
+    --muted: #7A6F62;
+    --hairline: rgba(38,33,27,.12);
+    --accent: #C56646;
+    --accent-ink: #A94E30;
+    --sage-bg: #E4EADF;
+    --sage-ink: #3F5237;
+    --focus: #A94E30;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1E1A15;
+      --surface: #26211B;
+      --ink: #F3ECDF;
+      --muted: #B0A597;
+      --hairline: rgba(243,236,223,.14);
+      --accent: #E0805C;
+      --accent-ink: #F0A484;
+      --sage-bg: #2C3428;
+      --sage-ink: #A9C29C;
+      --focus: #E0805C;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1E1A15;
+    --surface: #26211B;
+    --ink: #F3ECDF;
+    --muted: #B0A597;
+    --hairline: rgba(243,236,223,.14);
+    --accent: #E0805C;
+    --accent-ink: #F0A484;
+    --sage-bg: #2C3428;
+    --sage-ink: #A9C29C;
+    --focus: #E0805C;
+  }
+  :root[data-theme="light"] {
+    --bg: #F4EEE6;
+    --surface: #FFFCF7;
+    --ink: #26211B;
+    --muted: #7A6F62;
+    --hairline: rgba(38,33,27,.12);
+    --accent: #C56646;
+    --accent-ink: #A94E30;
+    --sage-bg: #E4EADF;
+    --sage-ink: #3F5237;
+    --focus: #A94E30;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-ink); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.mast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+  .mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: var(--accent);
+    flex: none;
+    display: grid;
+    place-items: center;
+  }
+  .mark svg { width: 15px; height: 15px; }
+  .wordmark {
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .mast-meta {
+    margin-left: auto;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1 {
+    font-weight: 800;
+    font-size: clamp(28px, 5vw, 38px);
+    letter-spacing: -0.015em;
+    line-height: 1.12;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .dek {
+    font-size: 16.5px;
+    color: var(--muted);
+    margin: 0 0 36px;
+    max-width: 46ch;
+  }
+
+  .callout {
+    background: var(--sage-bg);
+    color: var(--sage-ink);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 44px;
+  }
+  .callout .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin-bottom: 8px;
+  }
+  .callout p { margin: 0 0 8px; font-size: 15px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .callout strong { font-weight: 700; }
+
+  section { margin-bottom: 40px; }
+  section + section { padding-top: 4px; border-top: 1px solid var(--hairline); padding-top: 40px; }
+
+  h2 {
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+  }
+  h2 .num {
+    display: inline-block;
+    color: var(--accent-ink);
+    font-variant-numeric: tabular-nums;
+    margin-right: 10px;
+    opacity: 0.6;
+  }
+
+  p { margin: 0 0 14px; max-width: 66ch; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; max-width: 62ch; }
+  li:last-child { margin-bottom: 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+
+  .grid-table {
+    display: grid;
+    grid-template-columns: minmax(140px, 1fr) 2fr;
+    gap: 1px;
+    background: var(--hairline);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 18px 0 14px;
+    font-size: 14.5px;
+  }
+  .grid-table > div {
+    background: var(--surface);
+    padding: 12px 14px;
+  }
+  .grid-table > div:nth-child(4n+1),
+  .grid-table > div:nth-child(4n+2) {
+    background: var(--surface);
+  }
+  .grid-table .label {
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--hairline);
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--accent-ink); }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 40px 18px 72px; }
+    header.mast { flex-wrap: wrap; }
+    .mast-meta { margin-left: 0; text-align: left; }
+    .grid-table { grid-template-columns: 1fr; }
+    .grid-table .label { padding-bottom: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 2 L20 20 L12 15.5 L4 20 Z" fill="#FFFCF7"/></svg>
+    </div>
+    <span class="wordmark">Waypoint</span>
+    <div class="mast-meta">Effective 14 July 2026<br>Version 1.0</div>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="dek">Waypoint is a food and workout tracker built to run entirely on your phone. This page explains, plainly, what that means for your data.</p>
+
+  <div class="callout">
+    <div class="eyebrow">The short version</div>
+    <p>Waypoint has no account, no server, and no analytics. Everything you log — meals, workouts, weight, photos — is stored only in a local database on your device. We do not see it, sell it, or send it anywhere. The one exception is barcode scanning, explained in Section 2.</p>
+  </div>
+
+  <section>
+    <h2><span class="num">1</span>What Waypoint stores, and where</h2>
+    <p>All data you enter — food logs, workout sessions, body measurements, progress photos, routines, and settings — is written to a private database and file storage on your own device, using Android's standard app-sandboxed storage. It is never uploaded, synced, or transmitted to us or any third party.</p>
+    <p>We do not operate a server for Waypoint. There is no account to create, so there is no email, password, or profile information for us to collect in the first place.</p>
+    <p>If you export your data (Settings → Export &amp; import) as a JSON or CSV file, that export is saved to a location you choose. From that point, it's an ordinary file on your device — Waypoint does not track or transmit it. What you do with it afterward, including sharing it yourself, is entirely up to you.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>The one network request: barcode lookups</h2>
+    <p>When you scan a packaged food's barcode, Waypoint sends that barcode number to <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, a nonprofit, open-data food database, to look up the product's nutrition facts. This happens only when you actively scan a barcode — never in the background, and never for any other feature.</p>
+    <p>What's sent is the barcode number itself, nothing else. No name, no device identifier, no account — Waypoint doesn't have any of those to send. The result is cached on your device so the same product doesn't need a repeat lookup.</p>
+    <p>Open Food Facts' own handling of that request is governed by their <a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">privacy policy</a>, not ours.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>Permissions, and why we ask</h2>
+    <div class="grid-table">
+      <div class="label">Camera</div>
+      <div>Used only while you're actively scanning a barcode or taking a progress photo. Images are processed on-device (for barcode recognition) or saved to your local photo storage; neither is uploaded.</div>
+      <div class="label">Notifications</div>
+      <div>Used for local, on-device reminders only — such as your rest timer between sets. No notification involves a network request or leaves your phone.</div>
+    </div>
+    <p>Waypoint does not request location, contacts, microphone, or any other permission beyond the two above.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>What we don't do</h2>
+    <ul>
+      <li>No account creation or sign-in of any kind</li>
+      <li>No analytics, crash reporting, or usage tracking</li>
+      <li>No advertising or ad networks</li>
+      <li>No selling, sharing, or otherwise monetizing your data — we don't have it to sell</li>
+      <li>No cloud backup or sync (back up your own data via Export in Settings)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>Deleting your data</h2>
+    <p>Uninstalling Waypoint removes its local database and all stored data from your device, following Android's standard app-removal behavior. Because nothing is stored anywhere else, there is nothing further to request deletion of.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>Children</h2>
+    <p>Waypoint is not directed at children and is not intended for users under 18, consistent with the app's own onboarding disclaimer. We do not knowingly collect data from children, and given the app collects no data off-device in the first place, none is retained anywhere by us regardless of user age.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>Changes to this policy</h2>
+    <p>If this policy changes — for instance, if a future feature introduces a new network request — this page will be updated and the version number and effective date above will change accordingly. We won't broaden what leaves your device without reflecting it here first.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>Contact</h2>
+    <p>Questions about this policy or how Waypoint handles data can be sent to the developer contact address listed on Waypoint's Google Play Store listing.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Waypoint</span>
+    <span>This page's source is public — the app's is not.</span>
+  </footer>
+
+</div>
+</body>
+</html>
